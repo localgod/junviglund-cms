@@ -38,7 +38,7 @@
     "@types/react": "^19.3.3",
     "@types/styled-components": "^5.1.36",
     "oxfmt": "^0.81.0",
-    "oxlint": "^1.95.0",
+    "oxlint": "^1.97.0",
     "typescript": "^7.0.2"
   }
 }
