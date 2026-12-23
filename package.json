@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/styled-components": "^5.1.36",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
